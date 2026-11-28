@@ -3,8 +3,8 @@
   "video_id": "",
   "packages": [
     {
-      "name": "Semilla",
-      "meaning": "Seed",
+      "name": "Seed",
+      "meaning": "",
       "length": "1 month",
       "sessions": "2 sessions of 75 min",
       "usd": "$390",
@@ -15,36 +15,39 @@
         "Recording and setup advice",
         "Feedback on 2 tracks",
         "Voice messages between sessions"
-      ]
+      ],
+      "drawing": "./images/paths/seed.svg"
     },
     {
-      "name": "Raíz",
-      "meaning": "Root",
+      "name": "Root",
+      "meaning": "",
       "length": "3 months",
       "sessions": "6 sessions of 90 min",
       "usd": "$360",
       "eur": "€325",
       "plan": "per month · $1,080 / €975 in total",
       "includes": [
-        "Everything in Semilla",
+        "Everything in Seed",
         "Ableton Live coaching on your own music",
         "Feedback on 6 tracks",
         "Creative blocks and your posture as an artist"
-      ]
+      ],
+      "drawing": "./images/paths/root.svg"
     },
     {
-      "name": "Cosecha",
-      "meaning": "Harvest",
+      "name": "Bloom",
+      "meaning": "",
       "length": "6 months",
       "sessions": "12 sessions of 90 min",
       "usd": "$330",
       "eur": "€295",
       "plan": "per month · $1,980 / €1,770 in total",
       "includes": [
-        "Everything in Raíz",
+        "Everything in Root",
         "Catalogue curation, like a label",
         "Full release plan"
-      ]
+      ],
+      "drawing": "./images/paths/bloom.svg"
     }
   ],
   "photos": [

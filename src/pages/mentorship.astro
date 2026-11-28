@@ -41,9 +41,9 @@ import Gallery from '../components/Gallery.astro';
     <div class="grid3">
       {(m.packages||[]).map((p, i) => (
         <article class={`card pkg ${i === 2 ? 'feature' : ''}`}>
-          <Glyph name={glyphs[i]} size={40} color={i === 2 ? 'var(--copal)' : 'var(--gold)'} />
-          <h3 class="h1" style="font-size:44px;margin-top:12px">{p.name}</h3>
-          <p class="italic" style="font-size:18px;margin:2px 0 14px">{p.meaning}, {p.length}</p>
+          <h3 class="h1" style="font-size:44px;margin-top:4px">{p.name}</h3>
+          {p.drawing && <img class={`pkg-draw${i === 2 ? ' on-dark' : ''}`} src={p.drawing} alt="" loading="lazy" />}
+          <p class="italic" style="font-size:18px;margin:2px 0 14px">{[p.meaning, p.length].filter(Boolean).join(', ')}</p>
           {showPrices && <p class="price">{p.usd} <span>/ {p.eur}</span></p>}
           {showPrices && p.plan && <p class="mono">{p.plan}</p>}
           <p class="mono" style="color:var(--maize);margin-top:10px">{p.sessions}, every 2 weeks</p>
@@ -137,6 +137,8 @@ import Gallery from '../components/Gallery.astro';
 </style>
 <style>
 .cal-inline{width:100%;min-height:640px;max-width:1040px;margin:0 auto;background:#fff;border:1px solid var(--line)}
+.pkg-draw{display:block;height:120px;width:auto;margin:6px auto 10px}
+.pkg-draw.on-dark{filter:brightness(1.45) saturate(.9)}
 </style>
 <script is:inline>
 (function(){var el=document.getElementById('cal-inline');if(!el)return;var link=el.dataset.calLink;

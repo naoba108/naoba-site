@@ -397,7 +397,8 @@ content:
         list: true
         fields:
           - { name: name, label: Name, type: string }
-          - { name: meaning, label: Meaning, type: string }
+          - { name: drawing, label: Line drawing (under the name), type: image }
+          - { name: meaning, label: Meaning (optional), type: string }
           - { name: length, label: Length, type: string }
           - { name: sessions, label: Sessions, type: string }
           - { name: usd, label: Price USD, type: string }
