@@ -9,7 +9,7 @@
       "sessions": "2 sessions of 75 min",
       "usd": "$390",
       "eur": "€350",
-      "plan": "",
+      "plan": "for 1 month",
       "includes": [
         "A written roadmap for your music",
         "Recording and setup advice",
@@ -22,9 +22,9 @@
       "meaning": "Root",
       "length": "3 months",
       "sessions": "6 sessions of 90 min",
-      "usd": "$1,150",
-      "eur": "€1,035",
-      "plan": "or 3 × $395 / €355",
+      "usd": "$360",
+      "eur": "€325",
+      "plan": "per month · $1,080 / €975 in total",
       "includes": [
         "Everything in Semilla",
         "Ableton Live coaching on your own music",
@@ -37,13 +37,12 @@
       "meaning": "Harvest",
       "length": "6 months",
       "sessions": "12 sessions of 90 min",
-      "usd": "$2,200",
-      "eur": "€1,975",
-      "plan": "or 6 × $375 / €340",
+      "usd": "$330",
+      "eur": "€295",
+      "plan": "per month · $1,980 / €1,770 in total",
       "includes": [
         "Everything in Raíz",
         "Catalogue curation, like a label",
-        "Mixing and mastering of an EP (5 tracks)",
         "Full release plan"
       ]
     }
@@ -99,9 +98,9 @@
   ],
   "guide": {
     "show_prices": false,
-    "from": "Paths from $390 / €350",
+    "from": "Paths from $330 / €295 a month",
     "title": "Get the full pathways guide",
-    "text": "Leave your email and the guide opens right away: all three paths, prices and payment plans. You'll also receive Letters from the field, my newsletter. Leave anytime.",
+    "text": "Leave your email and the guide opens right away: all three paths and their monthly prices. You'll also receive Letters from the field, my newsletter. Leave anytime.",
     "button": "Send me the guide",
     "done": "Your guide is ready. It's open in a new tab, and you can also download it here.",
     "file": "./files/NAOBA-Mentorship-Pathways.pdf"
