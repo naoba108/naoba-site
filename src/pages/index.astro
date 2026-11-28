@@ -262,6 +262,9 @@ document.querySelectorAll('[data-carousel]').forEach(root => {
 .sdoor .italic{font-size:17px}
 .small-doors .sdoor .h2{font-size:clamp(26px,2.9vw,40px) !important;letter-spacing:.03em}
 @media (max-width:820px){.portal{grid-template-rows:2fr 1fr}.doors{grid-template-columns:1fr;grid-template-rows:1fr 1fr}.door + .door{border-left:0}.door{padding:20px}.door .italic{font-size:15px;margin:4px 0 10px}.door .btn{padding:12px 18px;font-size:11px}.sdoor{padding:14px}.sdoor .h2{font-size:20px}.sdoor .italic{display:none}.small-doors{grid-template-columns:repeat(2,1fr)}.sdoor:nth-child(2){border-right:0}.sdoor:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+.door .txt,.sdoor .h2,.sdoor .italic{text-shadow:0 2px 18px rgba(0,0,0,.85),0 1px 4px rgba(0,0,0,.7)}
+.door .btn{box-shadow:0 4px 18px rgba(0,0,0,.45)}
+@media (max-width:820px){.portal{height:auto;min-height:0;display:block}.doors{display:block}.door{min-height:56svh}.small-doors{display:grid}.sdoor{min-height:46vw}}
 .listen-strip{display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 20px;background:var(--obsidian);border-top:1px solid var(--line);text-decoration:none;color:var(--lgold)}
 .listen-strip:hover .strip-text{color:var(--copal)}
 .wave{display:flex;align-items:center;gap:3px;height:26px}
