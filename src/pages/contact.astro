@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Glyph from '../components/Glyph.astro';
-import Social from '../components/Social.astro';
+import icons from '../components/icons.json';
 import site from '../content/site.json';
 import contact from '../content/contact.json';
 const reasons = ['Booking a DJ set', 'Hosting a CACAO Bass gathering', 'Mentorship', 'Mixing & mastering', 'Journeys', 'Film or sound design', 'Something else'];
@@ -35,12 +35,10 @@ const reasons = ['Booking a DJ set', 'Hosting a CACAO Bass gathering', 'Mentorsh
     <div>
       <Glyph name="temple" size={48} />
       <p class="italic" style="margin-top:16px">{contact.aside}</p>
-      <div style="margin-top:22px"><Social tone="light" /></div>
-      <ul class="list" style="margin-top:28px">
-        <li><a href={site.kofi}>Ko-fi</a><span class="mono">shop and support</span></li>
-        <li><a href={site.substack}>Substack</a><span class="mono">letters</span></li>
-        <li><a href={site.instagram}>Instagram</a><span class="mono">@naobamusic</span></li>
-        <li><a href={site.soundcloud}>SoundCloud</a><span class="mono">mixes</span></li>
+      <ul class="plats">
+        {[['kofi','Ko-fi','shop and support'],['substack','Substack','letters'],['spotify','Spotify','listen'],['soundcloud','SoundCloud','mixes'],['bandcamp','Bandcamp','albums'],['youtube','YouTube','videos'],['instagram','Instagram','@naobamusic'],['tiktok','TikTok','@naobamusic'],['facebook','Facebook','naobamusica'],['x','X','@heartinnature_']].filter(([k]) => site[k]).map(([k, name, tag]) => (
+          <li><a href={site[k]}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d={icons[k].path} fill="currentColor" /></svg><span class="pn">{name}</span><span class="mono">{tag}</span></a></li>
+        ))}
       </ul>
     </div>
   </div>
@@ -63,6 +61,13 @@ if(q.get('sent')){var n=document.getElementById('form-note');if(n)n.hidden=false
 
 <style>
 .form{display:grid;gap:18px}
+.plats{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;text-align:left}
+.plats a{display:grid;grid-template-columns:20px 1fr;column-gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--gold)}
+.plats svg{grid-row:span 2}
+.plats .pn{font-family:var(--head);font-size:19px;line-height:1.1}
+.plats .mono{font-size:10.5px;opacity:.75}
+.plats a:hover .pn{color:var(--copal)}
+@media (max-width:520px){.plats{grid-template-columns:1fr}}
 .cal{text-align:center}
 .cal-geo{display:block;margin:0 auto 18px;width:min(220px,50vw);height:auto}
 .cal .h2{margin-top:6px}
