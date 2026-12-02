@@ -17,7 +17,11 @@ const reasons = ['Booking a DJ set', 'Hosting a CACAO Bass gathering', 'Mentorsh
 
 <section class="band">
   <div class="wrap grid2" style="align-items:start">
-    <form class="form" id="contact">
+    <form class="form" id="contact" action={`https://formsubmit.co/${site.email}`} method="POST">
+      <input type="hidden" name="_subject" value="New message from naobasounds.com" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_next" value="https://naobasounds.com/contact.html?sent=1#contact" />
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
       <label>Your name<input name="name" required autocomplete="name" /></label>
       <label>Your email<input name="email" type="email" required autocomplete="email" /></label>
       <label>What is it about?
@@ -26,12 +30,11 @@ const reasons = ['Booking a DJ set', 'Hosting a CACAO Bass gathering', 'Mentorsh
       <label>Date and place, if it's an event<input name="when" /></label>
       <label>Message<textarea name="message" rows="5" required></textarea></label>
       <button class="btn solid" type="submit">Send</button>
-      <p class="small" id="form-note" role="status"></p>
+      <p class="small" id="form-note" role="status" hidden>Thank you, your message is on its way. I'll write back soon.</p>
     </form>
     <div>
       <Glyph name="temple" size={48} />
       <p class="italic" style="margin-top:16px">{contact.aside}</p>
-      <p class="h3"><a href={`mailto:${site.email}`} style="text-decoration:none">{site.email}</a></p>
       <div style="margin-top:22px"><Social tone="light" /></div>
       <ul class="list" style="margin-top:28px">
         <li><a href={site.kofi}>Ko-fi</a><span class="mono">shop and support</span></li>
@@ -53,15 +56,9 @@ const reasons = ['Booking a DJ set', 'Hosting a CACAO Bass gathering', 'Mentorsh
   </div>
 </section>}
 
-<script is:inline define:vars={{ email: site.email }}>
-(function(){var r=new URLSearchParams(location.search).get('reason');var sel=document.querySelector('select[name=reason]');if(r&&sel){[...sel.options].forEach(function(o){if(o.text===r)sel.value=o.text})}})();
-document.getElementById('contact').addEventListener('submit', function (e) {
-  e.preventDefault();
-  const f = new FormData(this);
-  const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nAbout: ${f.get('reason')}\nWhen/where: ${f.get('when')}\n\n${f.get('message')}`;
-  location.href = `mailto:${email}?subject=${encodeURIComponent('NAOBA: ' + f.get('reason'))}&body=${encodeURIComponent(body)}`;
-  document.getElementById('form-note').textContent = `Your email app should open now. If it doesn't, write to ${email}.`;
-});
+<script is:inline>
+(function(){var q=new URLSearchParams(location.search);var r=q.get('reason');var sel=document.querySelector('select[name=reason]');if(r&&sel){[...sel.options].forEach(function(o){if(o.text===r)sel.value=o.text})}
+if(q.get('sent')){var n=document.getElementById('form-note');if(n)n.hidden=false;}})();
 </script>
 
 <style>
