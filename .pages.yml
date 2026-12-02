@@ -438,6 +438,13 @@ content:
       - { name: services_line, label: Services line (under What I make), type: text }
       - { name: intro, label: Intro, type: text }
       - { name: showreel_id, label: Showreel YouTube ID, type: string }
+      - name: reels
+        label: More reels (shown under the showreel)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: url, label: YouTube link, type: string }
       - name: services
         label: What I make
         type: object

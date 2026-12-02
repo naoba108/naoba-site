@@ -24,6 +24,10 @@ import Gallery from '../components/Gallery.astro';
     <p class="italic" style="margin:0">{film.intro}</p>
     <Video id={film.showreel_id} title="Showreel" />
   </div>
+  {(film.reels||[]).length > 0 && <div class="wrap reels">
+    {film.reels.map(r => { const m=(r.url||'').match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/); return (
+      <div class="reel"><Video id={m ? m[1] : ''} title={r.title} /><p class="reel-t">{r.title}</p></div>); })}
+  </div>}
 </section>
 
 <section class="band noche">
@@ -104,5 +108,8 @@ document.getElementById('quote-form').addEventListener('submit', function (e) {
 .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
 .form button{justify-self:start}
 @media (max-width:820px){.grid4{grid-template-columns:1fr 1fr}}
+.reels{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:48px}
+.reel-t{margin:12px 0 0;text-align:center;font-variant:small-caps;letter-spacing:.08em;font-size:17px;color:var(--gold)}
+@media (max-width:820px){.reels{grid-template-columns:1fr;gap:28px;margin-top:36px}}
 </style>
 </Base>

@@ -170,5 +170,15 @@
     "gallery": "From the studio and the screen",
     "quote": "Tell me about your project",
     "quote_text": "Share a few details and I'll write back with ideas, a timeline and a quote."
-  }
+  },
+  "reels": [
+    {
+      "title": "Soundtrack Reel 1",
+      "url": "https://youtu.be/DloylNwhXw8"
+    },
+    {
+      "title": "Soundtrack Reel 2",
+      "url": "https://youtu.be/OdKXp46QlHY"
+    }
+  ]
 }
