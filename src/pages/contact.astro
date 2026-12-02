@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Glyph from '../components/Glyph.astro';
+import Social from '../components/Social.astro';
 import site from '../content/site.json';
 import contact from '../content/contact.json';
 const reasons = ['Booking a DJ set', 'Hosting a CACAO Bass gathering', 'Mentorship', 'Mixing & mastering', 'Journeys', 'Film or sound design', 'Something else'];
@@ -31,6 +32,7 @@ const reasons = ['Booking a DJ set', 'Hosting a CACAO Bass gathering', 'Mentorsh
       <Glyph name="temple" size={48} />
       <p class="italic" style="margin-top:16px">{contact.aside}</p>
       <p class="h3"><a href={`mailto:${site.email}`} style="text-decoration:none">{site.email}</a></p>
+      <div style="margin-top:22px"><Social tone="light" /></div>
       <ul class="list" style="margin-top:28px">
         <li><a href={site.kofi}>Ko-fi</a><span class="mono">shop and support</span></li>
         <li><a href={site.substack}>Substack</a><span class="mono">letters</span></li>
