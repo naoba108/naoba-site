@@ -183,7 +183,14 @@ content:
         label: Top of page
         type: object
         fields:
-          - { name: image, label: Hero image, type: image }
+          - { name: image, label: Hero image (used if there are not 3 triptych photos), type: image }
+          - name: triptych
+            label: Three photos side by side (the middle one shows alone on phones)
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Photo, type: image }
+              - { name: focus, label: "Focus point (e.g. 50% 40% = center, a bit high)", type: string }
           - { name: kicker, label: Small line above the title, type: string }
           - { name: title, label: "Title (press Enter for a new line)", type: text }
       - name: titles

@@ -160,9 +160,23 @@
     }
   ],
   "hero": {
-    "image": "./images/film-studio-console.jpg",
+    "image": "./images/film-bamboo-session.jpg",
     "kicker": "Composer and sound designer",
-    "title": "Film & soundtrack"
+    "title": "Film & soundtrack",
+    "triptych": [
+      {
+        "image": "./images/film-studio-face.jpg",
+        "focus": "0% 75%"
+      },
+      {
+        "image": "./images/film-bamboo-session.jpg",
+        "focus": "50% 30%"
+      },
+      {
+        "image": "./images/film-studio-console.jpg",
+        "focus": "30% 60%"
+      }
+    ]
   },
   "titles": {
     "services": "What I make",
