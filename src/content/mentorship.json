@@ -52,6 +52,11 @@
   ],
   "photos": [
     {
+      "image": "./images/gallery/mentorship-session.webp",
+      "alt": "Tamara and an artist working together at a laptop in the studio",
+      "caption": "One-to-one session"
+    },
+    {
       "image": "./images/gallery/workshop-laptop.webp",
       "alt": "Women gathered around a laptop in a music production workshop",
       "caption": "Music production for women"
