@@ -89,6 +89,7 @@ content:
           - { name: gigs, label: Next gigs background image (shown faint), type: image }
           - { name: press, label: Press kit seal, type: image }
       - { name: strip_text, label: Text under the doors, type: string }
+      - { name: press_page_button, label: Button to the full press kit page, type: string }
       - name: tribe
         label: Newsletter invitation
         type: object

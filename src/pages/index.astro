@@ -115,41 +115,8 @@ const homeVideos = [dance.videos[0], listen.videos[0]];
     {G.press && <img class="sacred press-geo" src={G.press} alt="" width="300" height="300" loading="lazy" />}
     <p class="mono" style="margin-top:18px">{T.press_kicker}</p>
     <h2 class="h2">{T.press}</h2>
-    <p class="press-bio" style="white-space:pre-line">{press.bio_short}</p>
-    <p class="press-btns">
-      <a class="btn copal" href="./press/naoba-press-photos.zip" download>Download all photos (.zip)</a>
-      {press.photos_drive && <a class="btn" href={press.photos_drive} target="_blank" rel="noopener">{press.photos_drive_button || 'All high-res photos (Google Drive)'}</a>}
-      {press.epk_pdf && <a class="btn" href={press.epk_pdf}>EPK (PDF)</a>}
-      {press.rider_pdf && <a class="btn" href={press.rider_pdf}>Tech rider (PDF)</a>}
-    </p>
-
-    <h3 class="h3 sub" id="photos">{T.photos}</h3>
-    <div class="arches">
-      {photoSlots.map(ph => ph
-        ? <a class="arch" href={ph.href} download><img src={ph.thumb} alt={ph.title} loading="lazy" /><span>{ph.title}<em>Download</em></span></a>
-        : <div class="arch empty"><span>Photo coming soon</span></div>)}
-    </div>
-
-    <div class="award-hl" id="awards">
-      <p class="mono">{awards.highlight.title}</p>
-      {awards.highlight.image
-        ? <figure class="hl-figure"><img src={awards.highlight.image} alt={`${awards.highlight.detail}, ${awards.highlight.title}`} loading="lazy" /><figcaption>{awards.highlight.caption}</figcaption></figure>
-        : <p class="hl-title">{awards.highlight.detail}</p>}
-    </div>
-
-    <h3 class="h3 sub">{T.awards}</h3>
-    <div class="award-grid">
-      {(awards.awards||[]).map(a => (
-        <div class="award">
-          {a.image ? <a class="a-img" href={a.image} target="_blank" rel="noopener"><img src={a.image} alt={`${a.prize}, ${a.org}`} loading="lazy" /></a> : <div class="seal" aria-hidden="true"><Glyph name="sun" size={34} color="var(--lgold)" /></div>}
-          <p class="a-prize">{a.prize}</p>
-          <p class="mono">{a.org}</p>
-        </div>
-      ))}
-    </div>
-
     {(press.articles||[]).length > 0 && <>
-    <h3 class="h3 sub" id="in-the-press">{press.articles_title || 'In the press'}</h3>
+    <h3 class="h3 sub" id="in-the-press" style="margin-top:48px">{press.articles_title || 'In the press'}</h3>
     <div class="press-carousel" data-carousel aria-roledescription="carousel" aria-label="Press features">
       <div class="pc-track">
       {(press.articles||[]).map((ar, i) => {
@@ -183,12 +150,7 @@ const homeVideos = [dance.videos[0], listen.videos[0]];
     </div>
     </>}
 
-    <h3 class="h3 sub" id="stages">{T.stages}</h3>
-    {press.performed_note && <p class="italic stages-note">{press.performed_note}</p>}
-    <ul class="stages">
-      {(press.performed || []).map(pl => <li><span class="st-place">{pl.place}</span><span class="mono">{[pl.city, pl.country, pl.year].filter(Boolean).join(' · ')}</span></li>)}
-    </ul>
-
+    <p class="press-btns" style="margin-top:36px"><a class="btn copal" href="./press.html">{home.press_page_button || 'See the full press kit'}</a></p>
     <h3 class="h3 sub" id="videos">{T.watch}</h3>
   </div>
   {shortList.length > 0 && <div class="shorts" aria-label="Short videos">

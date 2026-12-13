@@ -13,13 +13,13 @@ const nav = [
     { href: './film.html', label: 'Soundtrack', key: 'film' }
   ] },
   { href: './journeys.html', label: 'Journeys', key: 'journeys' },
+  { href: './press.html', label: 'Press kit', key: 'press' },
   { href: './contact.html', label: 'Contact', key: 'contact' }
 ];
 const HT = home.titles || {};
 const homeSections = [
-  ['music', HT.music || 'Music'], ['gigs', HT.gigs || 'Next events'], ['press', HT.press || 'Press kit'],
-  ['photos', HT.photos || 'Photos'], ['awards', HT.awards || 'Awards'], ['in-the-press', press.articles_title || 'In the press'],
-  ['stages', HT.stages || 'Where I have played'], ['videos', HT.watch || 'Videos']
+  ['music', HT.music || 'Music'], ['gigs', HT.gigs || 'Next events'], ['in-the-press', press.articles_title || 'In the press'],
+  ['videos', HT.watch || 'Videos']
 ].map(([id, label]) => ({ href: `./index.html#${id}`, label }));
 const isOn = (n) => page === n.key || (n.children || []).some(c => c.key === page);
 import Signup from '../components/Signup.astro';
@@ -122,6 +122,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--maize);font:350 17px/1.75 var(--body)}
 a{color:var(--lgold)}
 a:hover{color:var(--copal)}
+*{-webkit-tap-highlight-color:transparent}
 a:focus-visible,button:focus-visible{outline:2px solid var(--copal);outline-offset:3px}
 img,video{max-width:100%;display:block}
 .bar{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--navh);transition:background .4s,border-color .4s;border-bottom:1px solid transparent;display:flex;justify-content:center;gap:48px;align-items:center;padding:0 28px;font:400 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
