@@ -25,7 +25,7 @@ BIO = ("NAOBA is the sound of Tamara Montenegro, a Nicaraguan-German producer, D
        "Each set is a somatic story, soothing or activating the nervous system and returning dancers to a remembrance.")
 TAGS = ['Ecstatic dance','Organic downtempo','Melodic bass','Afro-house','Latin','World fusion','Shamanic chants','Field recordings']
 CRED = [('Latin Grammy','consideration 2026'),('NPR · BBC Radio 4','featured'),('Mixmag · GROOVE','featured'),('Manu Chao','collaboration 2024')]
-venues = ' <i>·</i> '.join(f"<b>{e(v['place'])}</b> {e(', '.join(x for x in [v.get('city'), v.get('country')] if x and x not in v['place']))}" for v in P['performed'])
+venues = ' '.join(f"<span class=v><b>{e(v['place'])}</b> {e(', '.join(x for x in [v.get('city'), v.get('country')] if x and x not in v['place']))}{'' if k==len(P['performed'])-1 else ' <i>·</i>'}</span>" for k,v in enumerate(P['performed']))
 listen = ''.join(f'<li><a href="{e(l["url"])}">{e(l["label"])}</a></li>' for l in P.get('listen', []))
 watch = ''.join(f'<li><a href="{e(s["url"])}">{e(s["caption"])}</a></li>' for s in SH['items'])
 covers = ''.join(f'<div style="background-image:url({img(c)})"></div>' for c in ['i-034','i-037','i-029','i-022','i-040','i-026','i-031','i-028'])
@@ -60,9 +60,9 @@ h2{{font-family:'Italiana',serif;font-weight:400;font-size:22pt;margin:0;letter-
 .posters{{display:grid;grid-template-columns:1fr 1fr 1fr 1.6fr;gap:2mm;height:62mm;margin-top:5mm}}
 .posters div{{background-size:cover;background-position:center top}}
 .posters .t{{background-position:center 30%}}
-.venues{{margin-top:4mm;font-size:9.4pt;line-height:1.75}}
+.venues{{margin-top:4mm;font-size:9.4pt;line-height:1.75;text-align:center}}
 .venues b{{font-weight:400;color:#2B1C10}} .venues i{{color:#C08A3E;font-style:normal;margin:0 .8mm}}
-.venues{{color:#6b5640}}
+.venues{{color:#6b5640}} .venues .v{{white-space:nowrap}}
 .two{{display:grid;grid-template-columns:1.35fr 1fr;gap:9mm;margin-top:8mm}}
 .covers{{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6mm;margin-top:4mm}}
 .covers div{{aspect-ratio:1;background-size:cover;background-position:center}}
