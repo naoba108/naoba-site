@@ -43,6 +43,17 @@
       "country": "France"
     },
     {
+      "place": "Ecstatic Dance Nantes",
+      "city": "Nantes",
+      "country": "France",
+      "year": "2025"
+    },
+    {
+      "place": "La Terraza Magnética",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
       "place": "The Center San Francisco",
       "city": "San Francisco",
       "country": "USA"
@@ -201,7 +212,7 @@
   ],
   "photos_drive": "",
   "photos_drive_button": "All high-res photos (Google Drive)",
-  "epk_pdf": "./files/NAOBA-Press-Kit.pdf",
+  "epk_pdf": "./files/NAOBA-Press-Kit-Ecstatic-Dance.pdf",
   "epk_button": "Download the press kit (PDF)",
   "listen_title": "Listen",
   "listen": [
