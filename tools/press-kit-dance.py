@@ -96,7 +96,7 @@ ul{{list-style:none;margin:0;padding:0}}
  </div>
  <div class="book">
   <div><p class="mono" style="margin:0">DJ sets · dance journeys · festivals</p><h2 style="margin-top:2.5mm">Book NAOBA</h2>
-  <p><a href="https://naobasounds.com/contact.html">naobasounds.com/contact</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/naobamusic">@naobamusic</a></p>
+  <p><a href="mailto:naobamusic@proton.me">naobamusic@proton.me</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/naobamusic">@naobamusic</a> &nbsp;·&nbsp; <a href="https://naobasounds.com">naobasounds.com</a></p>
   <p style="opacity:.75;font-size:9pt">Full press kit, high-res photos and tech rider: naobasounds.com/press</p></div>
   <img src="file://{A}qr-press.png">
  </div>
