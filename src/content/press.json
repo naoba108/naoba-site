@@ -200,5 +200,27 @@
     }
   ],
   "photos_drive": "",
-  "photos_drive_button": "All high-res photos (Google Drive)"
+  "photos_drive_button": "All high-res photos (Google Drive)",
+  "epk_pdf": "./files/NAOBA-Press-Kit.pdf",
+  "epk_button": "Download the press kit (PDF)",
+  "listen_title": "Listen",
+  "listen": [
+    {
+      "label": "Ecstatic dance sets",
+      "url": "https://soundcloud.com/naobamusic/sets/ecstatic-dances"
+    },
+    {
+      "label": "Singles",
+      "url": "https://soundcloud.com/naobamusic/sets/singles"
+    },
+    {
+      "label": "Biospheres Reimagined",
+      "url": "https://soundcloud.com/naobamusic/sets/biospheres-reimagined-official"
+    }
+  ],
+  "live_title": "See NAOBA live",
+  "booking_title": "Booking",
+  "booking_text": "For DJ sets, live sound journeys, festivals and ceremonies, write to me and I will reply with availability, fees and a tech rider.",
+  "booking_button": "Book NAOBA",
+  "booking_contact_button": "Get in touch"
 }
