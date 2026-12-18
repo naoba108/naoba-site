@@ -243,5 +243,7 @@
   "booking_title": "Booking",
   "booking_text": "For DJ sets, live sound journeys, festivals and ceremonies, write to me and I will reply with availability, fees and a tech rider.",
   "booking_button": "Book NAOBA",
-  "booking_contact_button": "Get in touch"
+  "booking_contact_button": "Get in touch",
+  "hero_video": "./video/press-hero.mp4",
+  "hero_poster": "./images/press-hero-poster.jpg"
 }

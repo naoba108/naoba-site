@@ -550,6 +550,8 @@ content:
     type: file
     path: src/content/press.json
     fields:
+      - { name: hero_video, label: Slow-motion video at the top of the press page (mp4, under 20 MB), type: file, options: { media: video } }
+      - { name: hero_poster, label: Still image shown while the video loads, type: image }
       - { name: bio_short, label: Short bio for organisers, type: text }
       - { name: epk_pdf, label: Press kit PDF (upload or link), type: file, options: { media: files } }
       - { name: epk_button, label: Text of the press kit download button, type: string }
